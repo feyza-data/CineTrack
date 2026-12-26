@@ -70,22 +70,119 @@ Tek işlemde 1-5 bilet alınabilir.
 
 ### Ana Menü
 ```
-(Çıktıyı buraya yapıştır)
+========================================
+          CINETRACK SİNEMA SİSTEMİ
+========================================
+
+1 - Gösterimdeki filmleri listele
+2 - Bilet satın al
+3 - Bilet iptal et
+4 - Salon doluluk durumunu görüntüle
+5 - Film türüne göre arama yap
+6 - Günlük satış raporu
+7 - Programdan çıkış
+
+Seçiminiz:
 ```
 
 ### Bilet Satış Fişi
 ```
-(Çıktıyı buraya yapıştır)
+============ CINETRACK SİNEMA ============
+Bilet Satış Fişi
+Rezervasyon kodu: R1
+Müşteri: Feyzanur Yılmaz
+Film: Yıldızlararası
+Bilet türü: Öğrenci
+Bilet adedi: 3 adet
+Normal bilet toplamı: 600,00 TL
+Öğrenci indirimi (%25): -150,00 TL
+Bilet toplamı: 450,00 TL
+Yiyecek ve içecek: 300,00 TL
+Ödenen tutar: 750,00 TL
+İyi seyirler dileriz.
+==========================================
 ```
 
 ### Salon Doluluk Durumu
 ```
-(Çıktıyı buraya yapıştır)
+======= SALON DOLULUK DURUMU =======
+
+Film: Yıldızlararası
+
+  PERDE
+
+X X X O O 
+O O O O O 
+O O O O O 
+O O O O O 
+
+Toplam kapasite: 20
+Satılan koltuk: 3
+Boş koltuk: 17
+Doluluk oranı: %15
+
+Film: Başlangıç
+
+  PERDE
+
+O O O O O 
+O O O O O 
+O O O O O 
+O O O O O 
+O O O O O 
+
+Toplam kapasite: 25
+Satılan koltuk: 0
+Boş koltuk: 25
+Doluluk oranı: %0
+
+Film: Prestij
+
+  PERDE
+
+O O O O O 
+O O O O O 
+O O O O O 
+
+Toplam kapasite: 15
+Satılan koltuk: 0
+Boş koltuk: 15
+Doluluk oranı: %0
+
+Film: Coco
+
+  PERDE
+
+O O O O O 
+O O O O O 
+O O O O O 
+O O O O O 
+O O O O O 
+O O O O O 
+
+Toplam kapasite: 30
+Satılan koltuk: 0
+Boş koltuk: 30
+Doluluk oranı: %0
 ```
 
 ### Günlük Satış Raporu
 ```
-(Çıktıyı buraya yapıştır)
+======= GÜNLÜK SİNEMA SATIŞ RAPORU =======
+Toplam oluşturulan rezervasyon: 1
+Aktif rezervasyon: 1
+İptal edilen rezervasyon: 0
+Satılan aktif bilet: 3
+Net toplam gelir: 750,00 TL
+Ortalama rezervasyon geliri: 750,00 TL
+En çok bilet satılan film: Yıldızlararası
+En yüksek gelir elde edilen film: Yıldızlararası
+
+Filmlere göre satış ve doluluk:
+Yıldızlararası: 3/20 koltuk (%15)
+Başlangıç: 0/25 koltuk (%0)
+Prestij: 0/15 koltuk (%0)
+Coco: 0/30 koltuk (%0)
 ```
 
 ## Test Senaryoları ve Sonuçları
